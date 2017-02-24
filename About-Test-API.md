@@ -15,5 +15,5 @@ The API provides access to:
 
 **Work with your own editorial system**. Your editors search and download AP Images and AP Video content using your own editorial tools:
 
-1. **Run a search.** When an editor performs a search in your editorial system, your custom program searches the AP Images or AP Video collection and displays search results along with key metadata. Content itempricing is available upon request.
+1. **Run a search.** When an editor performs a search in your editorial system, your custom program searches the AP Images or AP Video collection and displays search results along with key metadata. Content item pricing is available upon request.
 
