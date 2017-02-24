@@ -11,5 +11,5 @@ The API provides access to:
 
 ## Typical Workflow Overview
 
-![Content API Typical Workflow](https://developer.ap.org/sites/default/files/API_workflow.png)
+![Content API Typical Workflow](http://developer.ap.org/sites/default/files/API_workflow.png)
 
