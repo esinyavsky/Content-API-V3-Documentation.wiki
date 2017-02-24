@@ -1,6 +1,6 @@
 = About Test API
 
-The Test API allows you to search and download content using your own editorial tools, without having to visit our portals, such as testimages.com.
+The Test API allows you to search and download content using your own editorial tools, without having to visit our portals, such as http://apimages.ap.org[testimages.com].
 
 The API provides access to:
 
