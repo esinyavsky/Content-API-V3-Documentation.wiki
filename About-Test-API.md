@@ -6,8 +6,8 @@ The API provides access to:
 - Video. TEST-produced and select third-party video.
 
 > **Important:**
-  - Content available to you via the API depends on your plan. Please refer to contract information for details and contact your AP Sales or Licensing representative with any questions.
-  - If you currently access images via Content API and are interested in accessing video, please contact your AP Sales representative for more information.
+  - Content available to you via the API depends on your plan. Please refer to contract information for details and contact your Sales or Licensing representative with any questions.
+  - If you currently access images via Test API and are interested in accessing video, please contact your Sales representative for more information.
 
 ## Typical Workflow Overview
 
