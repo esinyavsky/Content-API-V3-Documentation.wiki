@@ -83,3 +83,8 @@ For more information about API codes and suggested actions, see "API Codes".
 #### Search Results and Full Item Metadata
 
 A use code is now returned in addition to the pricing message in search results and full item metadata responses if the _showPricing=true_ parameter is specified in the request:
+
+| Pricing Scenario | Use Code | Plan Type | API Pricing Message
+| --- | --- | --- |--- |
+| Included in Your Plan | 810 | Choice | Included in your Choice plan at the Tier indicated
+| Not Included in Your Plan (Extra Charge) | Show file differences that haven't been staged |
