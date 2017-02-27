@@ -1,6 +1,6 @@
 # About Test API
 
-The Test API allows you to search and download content using your own editorial tools, without having to visit our portals, such as testimages.com.
+The Test API allows you to search and download content using your own editorial tools, without having to visit our portals, such as [testimages.com](http://apimages.com).
 The API provides access to:
 - **Images**. TEST-owned, member-owned and third-party images, including the full TEST Images archive and the TESTGraphics collection.
 - **Video**. TEST-produced and select third-party video.
@@ -20,4 +20,23 @@ The API provides access to:
 3. **Download content.** When an editor wants to download an image or video file, your custom program downloads the requested content file from the AP Content API system.
 4. **Review your account information.** When an editor wants to check how many downloads available for your plan have already been used or download your order history, your custom program retrieves your plan and usage information or order history from AP Content API.
 
+## API Keys
 
+An API key is the access key required for making API calls. If you have not received your API key, please contact Customer Support.
+
+## Supported Protocols
+
+- HTTPS 1.1 is supported for the API calls to api.ap.org. 
+- HTTP 1.1 is supported for the API calls to bapi.ap.org.
+
+## Client Implementation Requirement
+
+The implementation of your client application must allow new data elements and attributes to be added by AP by ignoring any markup that it does not recognize.
+
+## Recommended Practices
+
+It is recommended that your client application download content item renditions or retrieve full metadata using the _links returned in search results_ instead of constructing those links.
+
+> **Note:** This practice is also beneficial since the links returned in search results may contain additional optional parameters used for performance or troubleshooting.
+
+> **Important:** To receive pricing information in the Item Metadata method responses, make sure to add the `showPricing=true` parameter to the item metadata links along with the `apiKey `parameter.
