@@ -45,4 +45,4 @@ It is recommended that your client application download content item renditions 
 ### API Codes and Error Messages
 #### JSON Error Messages
 
-**_Important note for users of JSON search results:_** If you are currently requesting search results in JSON, you must **_make changes to your client application_** to process the error messages returned in JSON.
+**_Important note for users of JSON search results:_** If you are currently requesting search results in JSON, you must _make changes to your client application_ to process the error messages returned in JSON.
