@@ -5,7 +5,7 @@ The API provides access to:
 - _Images_. TEST-owned, member-owned and third-party images, including the full TEST Images archive and the TESTGraphics collection.
 - _Video_. TEST-produced and select third-party video.
 
-> #### Important:
+> _Important:_
   - Content available to you via the API depends on your plan. Please refer to contract information for details and contact your Sales or Licensing representative with any questions.
   - If you currently access images via Test API and are interested in accessing video, please contact your Sales representative for more information.
 
@@ -37,8 +37,6 @@ The implementation of your client application must allow new data elements and a
 
 It is recommended that your client application download content item renditions or retrieve full metadata using the _links returned in search results_ instead of constructing those links.
 
-> #### Note: 
-This practice is also beneficial since the links returned in search results may contain additional optional parameters used for performance or troubleshooting.
+> _Note:_ This practice is also beneficial since the links returned in search results may contain additional optional parameters used for performance or troubleshooting.
 
-> #### Important:
-To receive pricing information in the Item Metadata method responses, make sure to add the _showPricing=true_ parameter to the item metadata links along with the _apiKey_ parameter.
+> _Important:_To receive pricing information in the Item Metadata method responses, make sure to add the _showPricing=true_ parameter to the item metadata links along with the _apiKey_ parameter.
