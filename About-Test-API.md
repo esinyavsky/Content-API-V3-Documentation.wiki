@@ -104,9 +104,9 @@ In XML search results and full item metadata responses, the use code for the pri
 In JSON search results, the pricing message use code is returned in the "apUseCode" property; for example:
 
 ```JSON
-  "usageTerms": [
-      "This content is intended for editorial use only. For other uses, additional clearances may be required.",
-      "No Use in Japan",
-      "Included in your plan."],
-   "apUseCode": "801",
+"usageTerms": [
+   "This content is intended for editorial use only. For other uses, additional clearances may be required.",
+   "No Use in Japan",
+   "Included in your plan."],
+"apUseCode": "801",
 ```
