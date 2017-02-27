@@ -70,10 +70,10 @@ In addition to HTTP status codes, Content API now returns detail error codes if 
 
 **To access the list of detail error codes in XML:**
 
-http://api.ap.org/v2/docs/errors?apikey={apiKey}
+    http://api.ap.org/v2/docs/errors?apikey={apiKey}
 
 **To access the list of detail error codes in JSON:**
 
-http://api.ap.org/v2/docs/errors?apikey={apiKey}&format=json
+    http://api.ap.org/v2/docs/errors?apikey={apiKey}&format=json
 
 For more information about API codes and suggested actions, see "API Codes".
