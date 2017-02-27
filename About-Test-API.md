@@ -13,12 +13,12 @@ The API provides access to:
 
 ![Content API Typical Workflow](http://developer.ap.org/sites/default/files/API_workflow.png)
 
-**Work with your own editorial system**. Your editors search and download AP Images and AP Video content using your own editorial tools:
+_Work with your own editorial system_. Your editors search and download AP Images and AP Video content using your own editorial tools:
 
-1. **Run a search.** When an editor performs a search in your editorial system, your custom program searches the AP Images or AP Video collection and displays search results along with key metadata. Content item pricing is available upon request.
-2. **Pick a result to view metadata.** When an editor selects a search result, your custom program retrieves full content metadata (optionally, with pricing) from the AP Content API system.
-3. **Download content.** When an editor wants to download an image or video file, your custom program downloads the requested content file from the AP Content API system.
-4. **Review your account information.** When an editor wants to check how many downloads available for your plan have already been used or download your order history, your custom program retrieves your plan and usage information or order history from AP Content API.
+1. _Run a search._ When an editor performs a search in your editorial system, your custom program searches the AP Images or AP Video collection and displays search results along with key metadata. Content item pricing is available upon request.
+2. _Pick a result to view metadata._ When an editor selects a search result, your custom program retrieves full content metadata (optionally, with pricing) from the AP Content API system.
+3. _Download content._ When an editor wants to download an image or video file, your custom program downloads the requested content file from the AP Content API system.
+4. _Review your account information._ When an editor wants to check how many downloads available for your plan have already been used or download your order history, your custom program retrieves your plan and usage information or order history from AP Content API.
 
 ## API Keys
 
@@ -26,8 +26,8 @@ An API key is the access key required for making API calls. If you have not rece
 
 ## Supported Protocols
 
-- HTTPS 1.1 is supported for the API calls to api.ap.org. 
-- HTTP 1.1 is supported for the API calls to bapi.ap.org.
+- HTTPS 1.1 is supported for the API calls to _api.ap.org_. 
+- HTTP 1.1 is supported for the API calls to _bapi.ap.org_.
 
 ## Client Implementation Requirement
 
@@ -37,6 +37,8 @@ The implementation of your client application must allow new data elements and a
 
 It is recommended that your client application download content item renditions or retrieve full metadata using the _links returned in search results_ instead of constructing those links.
 
-> **Note:** This practice is also beneficial since the links returned in search results may contain additional optional parameters used for performance or troubleshooting.
+> ####Note:#### 
+This practice is also beneficial since the links returned in search results may contain additional optional parameters used for performance or troubleshooting.
 
-> **Important:** To receive pricing information in the Item Metadata method responses, make sure to add the **showPricing=true** parameter to the item metadata links along with the **apiKey** parameter.
+> ####Important:#### 
+To receive pricing information in the Item Metadata method responses, make sure to add the _showPricing=true_ parameter to the item metadata links along with the _apiKey_ parameter.
