@@ -40,3 +40,9 @@ It is recommended that your client application download content item renditions 
 > _Note:_ This practice is also beneficial since the links returned in search results may contain additional optional parameters used for performance or troubleshooting.
 
 > **_Important:_** To receive pricing information in the Item Metadata method responses, make sure to add the _showPricing=true_ parameter to the item metadata links along with the _apiKey_ parameter.
+
+## What’s New in This Release
+### API Codes and Error Messages
+#### JSON Error Messages
+
+
