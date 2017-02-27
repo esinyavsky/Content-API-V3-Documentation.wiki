@@ -46,3 +46,5 @@ It is recommended that your client application download content item renditions 
 #### JSON Error Messages
 
 **_Important note for users of JSON search results:_** If you are currently requesting search results in JSON, you must _make changes to your client application_ to process the error messages returned in JSON.
+
+By default, error messages are returned in XML. If JSON is requested (in the _Accept_ header or in the format parameter value), the error is now returned in JSON. For example, the following error is returned if JSON is requested and _detail=tires_ is specified instead of _detail=tiers_ in the My Plans request:
