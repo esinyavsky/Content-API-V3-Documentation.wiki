@@ -5,7 +5,7 @@ The API provides access to:
 - _Images_. TEST-owned, member-owned and third-party images, including the full TEST Images archive and the TESTGraphics collection.
 - _Video_. TEST-produced and select third-party video.
 
-> ###Important:###
+> ####Important:####
   - Content available to you via the API depends on your plan. Please refer to contract information for details and contact your Sales or Licensing representative with any questions.
   - If you currently access images via Test API and are interested in accessing video, please contact your Sales representative for more information.
 
