@@ -56,3 +56,14 @@ By default, error messages are returned in XML. If JSON is requested (in the _Ac
   "message": "Specified value for detail 'tires' is invalid"
 }
 ```
+#### Detail Error Codes
+
+In addition to HTTP status codes, Content API now returns detail error codes if available. For example, the following error is returned if _query_ is specified instead of _q_ in the search request:
+
+```XML
+<Error xmlns:i="http://www.w3.org/2001/XMLSchema-instance"> 
+   <Code>400</code> 
+   <DetailCode>5000</DetailCode> 
+   <Message>Specified parameter 'query' is invalid</Message>
+</Error>
+```
