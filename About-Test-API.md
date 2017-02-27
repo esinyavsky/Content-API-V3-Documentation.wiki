@@ -50,8 +50,8 @@ It is recommended that your client application download content item renditions 
 By default, error messages are returned in XML. If JSON is requested (in the _Accept_ header or in the format parameter value), the error is now returned in JSON. For example, the following error is returned if JSON is requested and _detail=tires_ is specified instead of _detail=tiers_ in the My Plans request:
 
     {
-  "code": 400,
-  "detailCode": 5001,
-  "message": "Specified value for detail 'tires' is invalid"
-}
+      "code": 400,
+      "detailCode": 5001,
+      "message": "Specified value for detail 'tires' is invalid"
+    }
 
