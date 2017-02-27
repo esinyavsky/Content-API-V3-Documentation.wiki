@@ -90,3 +90,23 @@ A use code is now returned in addition to the pricing message in search results 
 | Included in Your Plan | 801 | Other plans| Included in your plan
 | Not Included in Your Plan (Extra Charge) | 851 | All plans| Not included in your plan. Available for an extra charge.
 | Not Included in Your Plan (Contact Licensing) | 860 | All plans| Not included in your plan. To learn more about license rights, please contact your licensing representative.
+
+##### XML
+
+In XML search results and full item metadata responses, the use code for the pricing message is returned in the "role" attribute of the `usageTerms `element (for example, `role="apusecode:801"`):
+
+```XML
+<usageTerms role="apusecode:801">Included in your plan.</usageTerms>
+```
+
+#####JSON
+
+In JSON search results, the pricing message use code is returned in the "apUseCode" property; for example:
+
+```JSON
+  "usageTerms": [
+      "This content is intended for editorial use only. For other uses, additional clearances may be required.",
+      "No Use in Japan",
+      "Included in your plan."],
+   "apUseCode": "801",
+```
