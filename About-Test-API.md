@@ -87,4 +87,6 @@ A use code is now returned in addition to the pricing message in search results 
 | Pricing Scenario | Use Code | Plan Type | API Pricing Message
 | --- | --- | --- |--- |
 | Included in Your Plan | 810 | Choice | Included in your Choice plan at the Tier indicated
-| Not Included in Your Plan (Extra Charge) | Show file differences that haven't been staged |
+| Included in Your Plan | 801 | Other plans| Included in your plan
+| Not Included in Your Plan (Extra Charge) | 851 | All plans| Not included in your plan. Available for an extra charge.
+| Not Included in Your Plan (Contact Licensing) | 860 | All plans| Not included in your plan. To learn more about license rights, please contact your licensing representative.
