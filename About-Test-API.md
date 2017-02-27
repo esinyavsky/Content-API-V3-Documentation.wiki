@@ -77,3 +77,9 @@ In addition to HTTP status codes, Content API now returns detail error codes if 
     http://api.ap.org/v2/docs/errors?apikey={apiKey}&format=json
 
 For more information about API codes and suggested actions, see "API Codes".
+
+### Use Codes
+
+#### Search Results and Full Item Metadata
+
+A use code is now returned in addition to the pricing message in search results and full item metadata responses if the _showPricing=true_ parameter is specified in the request:
