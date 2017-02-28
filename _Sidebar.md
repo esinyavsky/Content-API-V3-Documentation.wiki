@@ -2,7 +2,7 @@
 
 - [Typical Workflow Overview] (https://github.com/esinyavsky/Content-API-Documentation/wiki#typical-workflow-overview)
 
-- 
+- [API Keys] (https://github.com/esinyavsky/Content-API-Documentation/wiki#api-keys)
 
 [Release Notes](https://github.com/esinyavsky/Content-API-Documentation/wiki/Release-Notes)
 
