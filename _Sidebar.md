@@ -3,6 +3,7 @@
 - [API Keys] (https://github.com/esinyavsky/Content-API-Documentation/wiki#api-keys)
 - [Supported Protocols] (https://github.com/esinyavsky/Content-API-Documentation/wiki#supported-protocols)
 - [Client Implementation Requirement] (https://github.com/esinyavsky/Content-API-Documentation/wiki#client-implementation-requirement)
+- [Recommended Practices] (https://github.com/esinyavsky/Content-API-Documentation/wiki#recommended-practices)
 
 [Release Notes](https://github.com/esinyavsky/Content-API-Documentation/wiki/Release-Notes)
 
