@@ -1,6 +1,6 @@
 [About AP Content API - Home](https://github.com/esinyavsky/Content-API-Documentation/wiki)
 
-    [Release Notes](https://github.com/esinyavsky/Content-API-Documentation/wiki/Release-Notes)
+  [Release Notes](https://github.com/esinyavsky/Content-API-Documentation/wiki/Release-Notes)
 
-    [Preview Guidelines](https://github.com/esinyavsky/Content-API-Documentation/wiki/Preview-Guidelines)
+  [Preview Guidelines](https://github.com/esinyavsky/Content-API-Documentation/wiki/Preview-Guidelines)
 
