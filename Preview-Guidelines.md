@@ -1,4 +1,4 @@
-# About AP Content API Preview Environment
+# About the Preview Environment
 The AP Content API preview environment allows you to test new features and changes prior to the general release to ensure that they are properly handled by your client application. AP strongly recommends testing the changes in the preview environment before they become available in your production systems.
 
 # Accessing the Preview Environment
