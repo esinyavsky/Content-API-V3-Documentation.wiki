@@ -11,10 +11,9 @@ https://api.ap.org/{version}/search[/{mediaType}]?apiKey={apiKey}[{OptionalSearc
 ```
 > **_Important:_** The request URI must be URL-encoded.
 
-### Request URI Parameters
-#### Base URI Parameters
+### Base Request URI Parameters
 - {version} (required): The API version; currently, the only valid value is _v2_.
 - {mediaType} (optional): The content media type; valid values are _photo_ (this is the default for AP Images, including all GraphicsBank content), _graphic_ and _video_. 
 
-Optional Search Parameters
+### Optional Search Parameters
 > **_Note_**: An implied AND operator is used between the parameters.
