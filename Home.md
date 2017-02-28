@@ -5,7 +5,7 @@ Welcome to the Content API Developer's Guide!
 Content API allows you to search and download content using your own editorial tools, without having to visit our portals, such as [apimages.com](http://apimages.com).
 The API provides access to:
 - _Images_. AP-owned, member-owned and third-party images, including the full AP Images archive and the GraphicsBank collection.
-- _Video_. AP-produced and select third-party video.
+    * _Video_. AP-produced and select third-party video.
 
 > **_Important:_**
   - Content available to you via the API depends on your plan. Please refer to contract information for details and contact your AP Sales or Licensing representative with any questions.
