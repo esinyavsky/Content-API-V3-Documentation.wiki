@@ -9,5 +9,5 @@
 
 [Preview Guidelines](https://github.com/esinyavsky/Content-API-Documentation/wiki/Preview-Guidelines)
 
-[Search](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search)
-- [Content Search Method](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search#content-search-method)
+[Search and Feed](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search-and-Feed)
+- [Search Method](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search#search-method)
