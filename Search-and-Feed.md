@@ -104,4 +104,10 @@ https://api.ap.org/[{version}]/content/feed?api_key={api_key}[{optional_paramete
 
 - **format**: The response format (currently, the only valid value is *json*). If no format is specified as the *format* parameter value or in the Accept header, JSON is returned. The *format* parameter value takes precedence over the Accept header value when both are specified.
 
+### Request Headers (Optional)
+
+- **Accept**: The MIME type of the returned data format (currently, only JSON is supported). The default is *application/json*. The format parameter value takes precedence over the Accept header value when both are specified.
+
+- **Accept-Encoding**: Compresses the response to the gzip format. The valid value is *gzip*.
+
 # Supported Query Syntax
