@@ -23,7 +23,7 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 
 - **exclude**: A comma-separated list of fields to exclude from the response.
 
-- **view**: Returns predefined sets of fields for each content item:
+- **view**: Returns a predefined set of fields for each content item:
   - _basic_: A limited set of fields (this is the default).
   - _full_: All available fields.
 
