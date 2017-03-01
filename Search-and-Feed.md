@@ -36,9 +36,9 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
   - _GraphicsBank_Photo_: Photo content from GraphicsBank.
   - _all_: All available content sets (this is the default).
   
-- **pricing**. By default, pricing information is not returned in the response. When _pricing=true_ is specified in the request, the response includes pricing for each content item.
+- **pricing**. By default, pricing information is not returned in the response. When *pricing=true* is specified in the request, the response includes pricing for each content item.
 
-
+- **all_filings**. 
 
 # Feed Method
 
