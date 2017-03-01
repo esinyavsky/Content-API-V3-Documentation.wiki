@@ -25,7 +25,7 @@ Sarah+Jessica+Parker
 Tom+Cruise&creationDate%3E2008
 ```
 
-# Feeds Method
+# Feed Method
 
 ## Description
 Returns a feed of content matching the specified criteria. Optionally, returns content item pricing information.
