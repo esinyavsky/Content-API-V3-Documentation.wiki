@@ -37,3 +37,5 @@ Returns a feed of content matching the specified criteria. Optionally, returns c
 https://api.ap.org/[{version}]/content/feed?api_key={api_key}[{optional_parameters}]
 ```
 > **_Important:_** The request URI must be URL-encoded.
+
+# Supported Query Syntax
