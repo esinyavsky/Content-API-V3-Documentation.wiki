@@ -11,7 +11,7 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 ```
 > **_Important:_** The request URI must be URL-encoded.
 
-### Base Request URI Parameter
+### Base URI Parameter
 - **version** (optional): The API version; for example, _v2_. When this parameter value is not specified, the latest API version is returned. 
 
 ### Optional Parameters
