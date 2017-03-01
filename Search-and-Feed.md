@@ -18,12 +18,7 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 > **_Note_**: An implied AND operator is used between the parameters.
 
 - {q}: The query expression used to search or filter content. For more information, see [Supported Query Syntax](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search-and-Feed#supported-query-syntax). Examples:
-```
-Sarah+Jessica+Parker
-```
-```
-Tom+Cruise&creationDate%3E2008
-```
+
 
 # Feed Method
 
