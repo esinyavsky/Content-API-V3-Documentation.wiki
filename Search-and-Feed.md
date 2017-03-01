@@ -23,7 +23,9 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 
 - **exclude**: A comma-separated list of fields to exclude from the response.
 
-- **basic**: Returns a predefined limited set of fields for each content item.
+- **view**: Returns predefined sets of fields for each content item:
+  - _basic_: A limited set of fields (this is the default).
+  - _full_: All available fields.
 
 - **content_set**: The content set to be searched. For the AP Images content, valid options are:
   - _editorial_: Editorial images.
