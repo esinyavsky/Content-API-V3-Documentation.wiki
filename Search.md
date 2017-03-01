@@ -17,3 +17,11 @@ https://api.ap.org/{version}/search[/{mediaType}]?apiKey={apiKey}[{OptionalSearc
 
 ### Optional Search Parameters
 > **_Note_**: An implied AND operator is used between the parameters.
+
+- {q}: The query expression. For more information, see “Supported Search Syntax”. Examples:
+```
+Sarah+Jessica+Parker
+```
+```
+Tom+Cruise&creationDate%3E2008
+```
