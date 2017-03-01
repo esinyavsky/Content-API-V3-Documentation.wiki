@@ -19,6 +19,10 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 
 - **q**: The query expression used to search or filter content. For more information, see [Supported Query Syntax](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search-and-Feed#supported-query-syntax). 
 
+- **include**: A comma-separated list of fields to include in the response.
+
+- **exclude**: A comma-separated list of fields to exclude from the response.
+
 - **content_set**: The content set to be searched. For the AP Images content, valid options are:
   - _editorial_: Editorial images.
   - _creativeRM_: Creative rights-managed images.
