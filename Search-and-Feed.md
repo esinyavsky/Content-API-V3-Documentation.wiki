@@ -17,7 +17,7 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 ### Optional Parameters
 > **_Note_**: An implied AND operator is used between the parameters.
 
-- {q}: The query expression used to search or filter content. For more information, see “Supported Search Syntax”. Examples:
+- {q}: The query expression used to search or filter content. For more information, see “Supported Query Syntax”. Examples:
 ```
 Sarah+Jessica+Parker
 ```
