@@ -7,7 +7,7 @@ Searches content using the specified search criteria. Optionally, returns conten
 - Method: _GET_
 - Request URI:
 ```
-https://api.ap.org/[{version}]/content/search?apiKey={apiKey}[{OptionalParameters}]
+https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parameters}]
 ```
 > **_Important:_** The request URI must be URL-encoded.
 
