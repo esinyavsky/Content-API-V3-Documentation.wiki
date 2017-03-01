@@ -12,4 +12,4 @@
 [Search and Feed](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search-and-Feed)
 - [Search Method](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search#search-method)
 - [Feed Method](https://github.com/esinyavsky/Content-API-Documentation/wiki/Feed#search-method)
-- [Supported Query Syntax]](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search-and-Feed#supported-query-syntax)
+- [Supported Query Syntax](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search-and-Feed#supported-query-syntax)
