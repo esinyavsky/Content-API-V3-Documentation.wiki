@@ -1,21 +1,20 @@
 # Content Search Method
 
 ## Description
-Searches AP Images or AP Video content using the specified search criteria. Optionally, returns content item pricing information.
+Searches content using the specified search criteria. Optionally, returns content item pricing information.
 
 ## Request
 - Method: _GET_
 - Request URI:
 ```
-https://api.ap.org/{version}/search[/{mediaType}]?apiKey={apiKey}[{OptionalSearchParameters}]
+https://api.ap.org/{version}/content/search?apiKey={apiKey}[{OptionalParameters}]
 ```
 > **_Important:_** The request URI must be URL-encoded.
 
 ### Base Request URI Parameters
-- {version} (required): The API version; currently, the only valid value is _v2_.
-- {mediaType} (optional): The content media type; valid values are _photo_ (this is the default for AP Images, including all GraphicsBank content), _graphic_ and _video_. 
+- {version} (optional): The API version; for example, _v2_. When this parameter value is not specified, the latest API version is returned. 
 
-### Optional Search Parameters
+### Optional Parameters
 > **_Note_**: An implied AND operator is used between the parameters.
 
 - {q}: The query expression. For more information, see “Supported Search Syntax”. Examples:
