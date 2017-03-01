@@ -38,7 +38,7 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
   
 - **pricing**. By default, pricing information is not returned in the response. When *pricing=true* is specified in the request, the response includes pricing for each content item.
 
-- **all_filings**. Returns all filings of ANPA and/or IPTC-formatted stories. If this parameter is not used, only the latest filing of a story is returned.
+- **all_filings**. When *all_filings=true* is specified in the request, the response includes all filings of ANPA and/or IPTC-formatted stories. If this parameter is not used, only the latest filing of a story is returned.
 
 - **page**: The requested page number within the set of search results. The default is 1. 
 
@@ -96,7 +96,7 @@ https://api.ap.org/[{version}]/content/feed?api_key={api_key}[{optional_paramete
   
 - **pricing**. By default, pricing information is not returned in the response. When *pricing=true* is specified in the request, the response includes pricing for each content item.
 
-- **all_filings**. Returns all filings of ANPA and/or IPTC-formatted stories. If this parameter is not used, only the latest filing of a story is returned.
+- **all_filings**. When *all_filings=true* is specified in the request, the response includes all filings of ANPA and/or IPTC-formatted stories. If this parameter is not used, only the latest filing of a story is returned.
 
 - **page**: The requested page number within the set of search results. The default is 1. 
 
