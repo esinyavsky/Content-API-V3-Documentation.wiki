@@ -7,17 +7,17 @@ Searches content using the specified search criteria. Optionally, returns conten
 - Method: _GET_
 - Request URI:
 ```
-https://api.ap.org/{version}/content/search?apiKey={apiKey}[{OptionalParameters}]
+https://api.ap.org/[{version}]/content/search?apiKey={apiKey}[{OptionalParameters}]
 ```
 > **_Important:_** The request URI must be URL-encoded.
 
-### Base Request URI Parameters
+### Base Request URI Parameter
 - {version} (optional): The API version; for example, _v2_. When this parameter value is not specified, the latest API version is returned. 
 
 ### Optional Parameters
 > **_Note_**: An implied AND operator is used between the parameters.
 
-- {q}: The query expression. For more information, see “Supported Search Syntax”. Examples:
+- {q}: The query expression used to search or filter content. For more information, see “Supported Search Syntax”. Examples:
 ```
 Sarah+Jessica+Parker
 ```
