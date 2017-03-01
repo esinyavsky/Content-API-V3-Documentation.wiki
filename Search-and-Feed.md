@@ -42,7 +42,11 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 
 - **page**: The requested page number within the set of search results. The default is 1. 
 
-- **page_size**: The maximum number of results to return per page. The default is 25 results with a maximum of 100 per page.  
+- **page_size**: The maximum number of results to return per page. The default is 25 results with a maximum of 100 per page.
+
+- **sort**: The sort order of the returned results.
+
+- **format**: The response format (currently, the only valid value is *json*). If no format is specified as the format parameter value or in the Accept header, JSON is returned. The *format* parameter value takes precedence over the Accept header value when both are specified.
 
 # Feed Method
 
