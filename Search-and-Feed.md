@@ -1,4 +1,4 @@
-# Content Search Method
+# Search Method
 
 ## Description
 Searches content using the specified search criteria. Optionally, returns content item pricing information.
@@ -24,3 +24,16 @@ Sarah+Jessica+Parker
 ```
 Tom+Cruise&creationDate%3E2008
 ```
+
+# Feeds Method
+
+## Description
+Returns a feed of content matching the specified criteria. Optionally, returns content item pricing information.
+
+## Request
+- Method: _GET_
+- Request URI:
+```
+https://api.ap.org/[{version}]/content/feed?api_key={api_key}[{optional_parameters}]
+```
+> **_Important:_** The request URI must be URL-encoded.
