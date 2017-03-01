@@ -23,6 +23,10 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 
 - **exclude**: A comma-separated list of fields to exclude from the response.
 
+- **view**: Service-defined field sets that make it easier to request common item representations:
+  - _basic_: Limited fields are returned for each item.
+  - _full_: All fields are returned for each item.
+
 - **content_set**: The content set to be searched. For the AP Images content, valid options are:
   - _editorial_: Editorial images.
   - _creativeRM_: Creative rights-managed images.
