@@ -46,6 +46,8 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 
 - **sort**: The sort order of the returned results.
 
+- **parametrics**: By default, query facets that allow you to refine the original search are returned for each content item at the entry level only. When *parametrics=true* is specified in the request, the response also includes query facets for the entire result set in the "queries" array at the top of the JSON response. 
+
 - **format**: The response format (currently, the only valid value is *json*). If no format is specified as the *format* parameter value or in the Accept header, JSON is returned. The *format* parameter value takes precedence over the Accept header value when both are specified.
 
 # Feed Method
