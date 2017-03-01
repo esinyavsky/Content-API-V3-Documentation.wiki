@@ -12,12 +12,24 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 > **_Important:_** The request URI must be URL-encoded.
 
 ### Base Request URI Parameter
-- {version} (optional): The API version; for example, _v2_. When this parameter value is not specified, the latest API version is returned. 
+- **version** (optional): The API version; for example, _v2_. When this parameter value is not specified, the latest API version is returned. 
 
 ### Optional Parameters
 > **_Note_**: An implied AND operator is used between the parameters.
 
-- {q}: The query expression used to search or filter content. For more information, see [Supported Query Syntax](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search-and-Feed#supported-query-syntax). Examples:
+- **q**: The query expression used to search or filter content. For more information, see [Supported Query Syntax](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search-and-Feed#supported-query-syntax). 
+
+- **content_set**: The content set to be searched. For the AP Images content, valid options are:
+  - _editorial_: Editorial images.
+  - _creativeRM_: Creative rights-managed images.
+  - _creativeRF_: Creative royalty-free images.
+  - _GraphicsBank_: All GraphicsBank content.
+  - _GraphicsBank_Graphic_: Graphics content from GraphicsBank.
+  - _GraphicsBank_Photo_: Photo content from GraphicsBank.
+  - _all_: All available content sets (this is the default).
+  
+- **pricing**. By default, pricing information is not returned in the response. When _pricing=true_ is specified in the request, the response includes pricing for each content item.
+
 
 
 # Feed Method
