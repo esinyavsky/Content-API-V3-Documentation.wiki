@@ -58,39 +58,18 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 
 ### Request URI Examples
 
-**Example 1.** This request returns content items created on November 10, 2012 that match all of the specified keywords (“Sarah,” “Jessica” and “Parker”), including pricing information for each item:
+**Example 1.** This request returns content items that match both keywords ("Tom" and "Brady"), including pricing information for each item:
 ```
-https://api.ap.org/v2/search?apiKey={apiKey}&q=Sarah+Jessica+Parker&creationDate=2012-11-10&showPricing=true
+https://api.ap.org/v3/content/search?api_key={api_key}&q=Tom+Brady&pricing=true
 ```
-**Example 2.** This request returns images featuring both Tom Cruise and Katie Holmes:
+**Example 2.** This request returns content items that match the keyword "soccer" that arrived later than ten days ago:
 ```
-https://api.ap.org/v2/search?apiKey={apiKey}&person=Tom+Cruise&person=Katie+Holmes
+https://api.ap.org/v3/content/search?api_key={api_key}&q=soccer+AND+arrivaldate>10daysAgo
 ```
-**Example 3.** This request returns images featuring either Tom Cruise or Katie Holmes:
+**Example 3.** This request returns all GraphicsBank graphics that match the keyword "football" and illustrate a news event that took place on November 9, 2016:
 ```
-https://api.ap.org/v2/search?apiKey={apiKey}&person=Tom+Cruise,Katie+Holmes
+https://api.ap.org/v3/content/search?api_key={api_key}&q=football+AND+creationDate=2016-11-09&contentSet=GraphicsBank_Graphic
 ```
-**Example 4.** This request returns content items created before 2011 that match all of the specified keywords (“Tom” and “Cruise”):
-```
-https://api.ap.org/v2/search?apiKey={apiKey}&q=Tom+Cruise+AND+creationDate<2011
-```
-**Example 5.** This request returns all GraphicsBank items that match the keyword "football":
-```
-https://api.ap.org/v2/search?apiKey={apiKey}&q=football&contentSet=GraphicsBank
-```
-**Example 6.** This request returns all GraphicsBank graphics that match the keyword "football" and illustrate a news event that took place on November 9, 2013:
-```
-https://api.ap.org/v2/search?apiKey={apiKey}&q=football&contentSet=GraphicsBank_Graphic&creationDate=2013-11-09
-```
-**Example 7.** This request returns videos that match both keywords ("Tom" and "Cruise"):
-```
-https://api.ap.org/v2/search/video?apiKey={apiKey}&q=Tom+Cruise
-```
-**Example 8.** This request returns videos that match the keyword "soccer" that arrived later than ten days ago:
-```
-https://api.ap.org/v2/search/video?apiKey={apiKey}&q=soccer+AND+arrivaldate>10daysAgo
-```
-
 
 
 # Feed Method
