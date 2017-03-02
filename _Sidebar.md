@@ -5,7 +5,7 @@
 - [Client Implementation Requirement] (https://github.com/esinyavsky/Content-API-Documentation/wiki#client-implementation-requirement)
 - [Recommended Practices] (https://github.com/esinyavsky/Content-API-Documentation/wiki#recommended-practices)
 
-[Release Notes](https://github.com/esinyavsky/Content-API-Documentation/wiki/Release-Notes)
+[Release Notes](/wiki/Release-Notes)
 
 [Preview Guidelines](https://github.com/esinyavsky/Content-API-Documentation/wiki/Preview-Guidelines)
 
