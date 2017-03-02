@@ -1,9 +1,9 @@
-[AP Content API - Home](https://github.com/esinyavsky/Content-API-Documentation/wiki)
-- [Typical Workflow Overview] (https://github.com/esinyavsky/Content-API-Documentation/wiki#typical-workflow-overview)
-- [API Keys] (https://github.com/esinyavsky/Content-API-Documentation/wiki#api-keys)
-- [Supported Protocols] (https://github.com/esinyavsky/Content-API-Documentation/wiki#supported-protocols)
-- [Client Implementation Requirement] (https://github.com/esinyavsky/Content-API-Documentation/wiki#client-implementation-requirement)
-- [Recommended Practices] (https://github.com/esinyavsky/Content-API-Documentation/wiki#recommended-practices)
+[AP Content API - Home](wiki)
+- [Typical Workflow Overview] (wiki#typical-workflow-overview)
+- [API Keys] (wiki#api-keys)
+- [Supported Protocols] (wiki#supported-protocols)
+- [Client Implementation Requirement] (wiki#client-implementation-requirement)
+- [Recommended Practices] (wiki#recommended-practices)
 
 [Release Notes](wiki/Release-Notes)
 
