@@ -58,11 +58,11 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 
 ### Request URI Examples
 
-Example request 1 returns content items created on November 10, 2012 that match all of the specified keywords (“Sarah,” “Jessica” and “Parker”), including pricing information for each item:
+**Example 1.** This request returns content items created on November 10, 2012 that match all of the specified keywords (“Sarah,” “Jessica” and “Parker”), including pricing information for each item:
 ```
 https://api.ap.org/v2/search?apiKey={apiKey}&q=Sarah+Jessica+Parker&creationDate=2012-11-10&showPricing=true
 ```
-Example request 2 returns images featuring both Tom Cruise and Katie Holmes:
+**Example 2.** This request returns images featuring both Tom Cruise and Katie Holmes:
 ```
 https://api.ap.org/v2/search?apiKey={apiKey}&person=Tom+Cruise&person=Katie+Holmes
 ```
