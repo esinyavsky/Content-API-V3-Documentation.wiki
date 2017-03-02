@@ -60,15 +60,15 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 
 **Example 1.** This request returns content items that match both keywords ("Tom" and "Brady"), including pricing information for each item:
 ```
-https://api.ap.org/v3/content/search?api_key={api_key}&q=Tom+Brady&pricing=true
+https://api.ap.org/content/search?api_key={api_key}&q=Tom+Brady&pricing=true
 ```
 **Example 2.** This request returns content items that match the keyword "soccer" that arrived later than ten days ago:
 ```
-https://api.ap.org/v3/content/search?api_key={api_key}&q=soccer+AND+arrivaldate>10daysAgo
+https://api.ap.org/content/search?api_key={api_key}&q=soccer+AND+arrivaldate>10daysAgo
 ```
 **Example 3.** This request returns all GraphicsBank graphics that match the keyword "football" and illustrate a news event that took place on November 9, 2016:
 ```
-https://api.ap.org/v3/content/search?api_key={api_key}&q=football+AND+creationDate=2016-11-09&contentSet=GraphicsBank_Graphic
+https://api.ap.org/content/search?api_key={api_key}&q=football+AND+creationDate=2016-11-09&contentSet=GraphicsBank_Graphic
 ```
 
 
