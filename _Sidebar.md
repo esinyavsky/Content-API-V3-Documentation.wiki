@@ -5,11 +5,11 @@
 - [Client Implementation Requirement] (#client-implementation-requirement)
 - [Recommended Practices] (#recommended-practices)
 
-[Release Notes](wiki/Release-Notes)
+[Release Notes](https://github.com/esinyavsky/Content-API-V3-Documentation/wiki/Release-Notes)
 
-[Preview Guidelines](wiki/Preview-Guidelines)
+[Preview Guidelines](https://github.com/esinyavsky/Content-API-V3-Documentation/wiki/Preview-Guidelines)
 
-[Search and Feed](wiki/Search-and-Feed)
+[Search and Feed](https://github.com/esinyavsky/Content-API-V3-Documentation/wiki/Search-and-Feed)
 - [Search Method](wiki/Search-and-Feed#search-method)
 - [Feed Method](wiki/Search-and-Feed#feed-method)
 - [Supported Query Syntax](wiki/Search-and-Feed#supported-query-syntax)
