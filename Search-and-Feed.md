@@ -86,10 +86,13 @@ https://api.ap.org/v2/search?apiKey={apiKey}&q=football&contentSet=GraphicsBank_
 ```
 https://api.ap.org/v2/search/video?apiKey={apiKey}&q=Tom+Cruise
 ```
-**Example 8.** This request returns videos that match both keywords ("Tom" and "Cruise"):
+**Example 8.** This request returns videos that match the keyword "soccer" that arrived later than ten days ago:
 ```
 https://api.ap.org/v2/search/video?apiKey={apiKey}&q=soccer+AND+arrivaldate>10daysAgo
 ```
+
+
+
 # Feed Method
 
 ## Description
