@@ -5,7 +5,7 @@
 - [Client Implementation Requirement] (#client-implementation-requirement)
 - [Recommended Practices] (#recommended-practices)
 
-[Release Notes](wiki/Release-Notes)
+[Release Notes](/Release-Notes)
 
 [Preview Guidelines](wiki/Preview-Guidelines)
 
