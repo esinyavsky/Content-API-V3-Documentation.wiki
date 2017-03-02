@@ -10,6 +10,6 @@
 [Preview Guidelines](https://github.com/esinyavsky/Content-API-V3-Documentation/wiki/Preview-Guidelines)
 
 [Search and Feed](https://github.com/esinyavsky/Content-API-V3-Documentation/wiki/Search-and-Feed)
-- [Search Method](wiki/Search-and-Feed#search-method)
-- [Feed Method](wiki/Search-and-Feed#feed-method)
-- [Supported Query Syntax](wiki/Search-and-Feed#supported-query-syntax)
+- [Search Method](#search-method)
+- [Feed Method](#feed-method)
+- [Supported Query Syntax](#supported-query-syntax)
