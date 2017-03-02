@@ -68,7 +68,7 @@ https://api.ap.org/content/search?api_key={api_key}&q=soccer+AND+arrivaldate>10d
 ```
 **Example 3.** This request returns all GraphicsBank graphics that match the keyword "football" and illustrate a news event that took place on November 9, 2016:
 ```
-https://api.ap.org/content/search?api_key={api_key}&q=football+AND+creationDate=2016-11-09&contentSet=GraphicsBank_Graphic
+https://api.ap.org/content/search?api_key={api_key}&q=football+AND+creationDate=2016-11-09&content_set=GraphicsBank_Graphic
 ```
 
 
