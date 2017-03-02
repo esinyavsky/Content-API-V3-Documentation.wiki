@@ -7,9 +7,9 @@
 
 [Release Notes](wiki/Release-Notes)
 
-[Preview Guidelines](https://github.com/esinyavsky/Content-API-Documentation/wiki/Preview-Guidelines)
+[Preview Guidelines](wiki/Preview-Guidelines)
 
-[Search and Feed](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search-and-Feed)
-- [Search Method](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search-and-Feed#search-method)
-- [Feed Method](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search-and-Feed#feed-method)
-- [Supported Query Syntax](https://github.com/esinyavsky/Content-API-Documentation/wiki/Search-and-Feed#supported-query-syntax)
+[Search and Feed](wiki/Search-and-Feed)
+- [Search Method](wiki/Search-and-Feed#search-method)
+- [Feed Method](wiki/Search-and-Feed#feed-method)
+- [Supported Query Syntax](wiki/Search-and-Feed#supported-query-syntax)
