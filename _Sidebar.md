@@ -1,4 +1,4 @@
-[AP Content API - Home](https://github.com/esinyavsky/Content-API-Documentation/wiki)
+[AP Content API - Home](https://github.com/esinyavsky/Content-API-V3-Documentation/wiki)
 - [Typical Workflow Overview] (wiki#typical-workflow-overview)
 - [API Keys] (wiki#api-keys)
 - [Supported Protocols] (wiki#supported-protocols)
