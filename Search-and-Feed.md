@@ -66,7 +66,30 @@ https://api.ap.org/v2/search?apiKey={apiKey}&q=Sarah+Jessica+Parker&creationDate
 ```
 https://api.ap.org/v2/search?apiKey={apiKey}&person=Tom+Cruise&person=Katie+Holmes
 ```
-
+**Example 3.** This request returns images featuring either Tom Cruise or Katie Holmes:
+```
+https://api.ap.org/v2/search?apiKey={apiKey}&person=Tom+Cruise,Katie+Holmes
+```
+**Example 4.** This request returns content items created before 2011 that match all of the specified keywords (“Tom” and “Cruise”):
+```
+https://api.ap.org/v2/search?apiKey={apiKey}&q=Tom+Cruise+AND+creationDate<2011
+```
+**Example 5.** This request returns all GraphicsBank items that match the keyword "football":
+```
+https://api.ap.org/v2/search?apiKey={apiKey}&q=football&contentSet=GraphicsBank
+```
+**Example 6.** This request returns all GraphicsBank graphics that match the keyword "football" and illustrate a news event that took place on November 9, 2013:
+```
+https://api.ap.org/v2/search?apiKey={apiKey}&q=football&contentSet=GraphicsBank_Graphic&creationDate=2013-11-09
+```
+**Example 7.** This request returns videos that match both keywords ("Tom" and "Cruise"):
+```
+https://api.ap.org/v2/search/video?apiKey={apiKey}&q=Tom+Cruise
+```
+**Example 8.** This request returns videos that match both keywords ("Tom" and "Cruise"):
+```
+https://api.ap.org/v2/search/video?apiKey={apiKey}&q=soccer+AND+arrivaldate>10daysAgo
+```
 # Feed Method
 
 ## Description
