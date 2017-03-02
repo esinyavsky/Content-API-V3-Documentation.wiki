@@ -56,6 +56,13 @@ https://api.ap.org/[{version}]/content/search?api_key={api_key}[{optional_parame
 
 - **Accept-Encoding**: Compresses the response to the gzip format. The valid value is *gzip*.
 
+### Request URI Examples
+
+1. This request returns content items created on November 10, 2012 that match all of the specified keywords (“Sarah,” “Jessica” and “Parker”), including pricing information for each item:
+```
+https://api.ap.org/v2/search?apiKey={apiKey}&q=Sarah+Jessica+Parker&creationDate=2012-11-10&showPricing=true
+```
+
 # Feed Method
 
 ## Description
